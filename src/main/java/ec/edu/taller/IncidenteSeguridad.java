@@ -21,4 +21,9 @@ public class IncidenteSeguridad {
     public String toString() {
         return codigo + " | " + tipo + " | " + prioridad + " | " + estado;
     }
+
+    public String getCodigo() {
+        String o = null;
+        return o;
+    }
 }
